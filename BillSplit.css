@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Heading */
+h2 {
+    color: #263b50;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.form {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border-color: #3498db;
+}
+
+/* Buttons */
+input[type="button"],
+input[type="reset"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="reset"] {
+    background: #e5e7eb;
+    color: #333;
+}
+
+input[type="reset"]:hover {
+    background: #d1d5db;
+}
+
+input[type="button"] {
+    background: #3498db;
+    color: white;
+}
+
+input[type="button"]:hover {
+    background: #217dbb;
+}
+
+/* Results */
+#TotalAmount,
+#perperson {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    color: #263b50;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+#perperson {
+    color: #16834a;
+}

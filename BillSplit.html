@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Split</title>
+    <link rel="stylesheet" href="BillSplit.css">
+</head>
+<body>
+    <h2>Bill Spliter!</h2><br>
+    <form class="form">
+            <label for="BillAmount" >Enter the Bill amount:</label>
+            <input type="number" id="BillAmount" class="BillAmount">
+
+            <label for="TipAmount">Enter the Tip amount:</label>
+            <input type="number" id="TipAmount" class="TipAmount">
+
+            <label for="TotalPeople">Enter the number of people:</label>
+            <input type="number" id="TotalPeople" class="TotalPeople">
+
+            <!-- <label for="TotalAmount">Enter the Total Bill amount:</label>
+            <input type="number" id="TotalAmount" class="TotalAmount"> -->
+
+            <input type="reset" value="reset" id="Reset">
+            <input type="button" value="Calculate" id="Calculate">
+
+        </form>
+
+        <p id="TotalAmount">Total bill:</p>
+        <p id="perperson">Amount per person is:</p>
+    
+</body>
+    <script src="BillSplit.js"></script>
+</html>
